@@ -1,0 +1,16 @@
+# build output
+bin/
+build/
+*.o
+*.out
+
+# run output
+*.log
+results/summary.md
+
+# editors / OS
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
